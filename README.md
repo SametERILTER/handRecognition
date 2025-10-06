@@ -28,5 +28,3 @@ Built with **Python**, **OpenCV**, **MediaPipe**, and **PyAutoGUI**.
 
 ```bash
 pip install opencv-python mediapipe pyautogui numpy
-```bash
-pip install opencv-python mediapipe pyautogui numpy
